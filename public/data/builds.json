@@ -1,0 +1,2660 @@
+{
+  "AiSR": {
+    "heroId": "AiSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "AiT": {
+    "heroId": "AiT",
+    "accessories": [
+      "SCDR",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "AmySR": {
+    "heroId": "AmySR",
+    "accessories": [
+      "SCDR",
+      "SCDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "ASPD • HP • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "PrayerOfBlessing": 5,
+      "InvisibleHand": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "AmyT": {
+    "heroId": "AmyT",
+    "accessories": [
+      "CRIT",
+      "CRIT",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "ArmeSR": {
+    "heroId": "ArmeSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "ArmeS": {
+    "heroId": "ArmeS",
+    "accessories": [
+      "CRIT",
+      "CRIT",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "ArmeT": {
+    "heroId": "ArmeT",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "LongLife": 5,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "AsinSR": {
+    "heroId": "AsinSR",
+    "accessories": [
+      "BDR",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "LongLife": 5,
+      "PrayerOfBlessing": 5,
+      "DivineProtection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "AsinT": {
+    "heroId": "AsinT",
+    "accessories": [
+      "BDR",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "LongLife": 5,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "AylaSR": {
+    "heroId": "AylaSR",
+    "accessories": [
+      "CRIT",
+      "CRIT",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PrayerOfBlessing": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "BastetSR": {
+    "heroId": "BastetSR",
+    "accessories": [
+      "CRIT",
+      "CRIT",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PrayerOfBlessing": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "BastetT": {
+    "heroId": "BastetT",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "BramSR": {
+    "heroId": "BramSR",
+    "accessories": [
+      "SCDR",
+      "SCDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "CallistoSR": {
+    "heroId": "CallistoSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "CallistoT": {
+    "heroId": "CallistoT",
+    "accessories": [
+      "SCDR",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "ASPD • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "LongLife": 5,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "CindySR": {
+    "heroId": "CindySR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 4,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "CindyT": {
+    "heroId": "CindyT",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "DecaneeSR": {
+    "heroId": "DecaneeSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 4,
+      "Impulse": 5,
+      "Connection": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "DecaneeT": {
+    "heroId": "DecaneeT",
+    "accessories": [
+      "SCDR",
+      "SCDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "DeiaSR": {
+    "heroId": "DeiaSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PrayerOfBlessing": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "DeiaT": {
+    "heroId": "DeiaT",
+    "accessories": [
+      "SCDR",
+      "SCDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "DioSR": {
+    "heroId": "DioSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "LongLife": 5,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "DioT": {
+    "heroId": "DioT",
+    "accessories": [
+      "BDR",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "ASPD • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "LongLife": 5,
+      "PrayerOfBlessing": 5,
+      "DivineProtection": 1,
+      "PureLuck": 4,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "EdelSR": {
+    "heroId": "EdelSR",
+    "accessories": [
+      "SCDR",
+      "SCDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "EdelT": {
+    "heroId": "EdelT",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PrayerOfBlessing": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "ElesisSR": {
+    "heroId": "ElesisSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "ElesisS": {
+    "heroId": "ElesisS",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 4,
+      "Impulse": 5,
+      "Connection": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "ElesisT": {
+    "heroId": "ElesisT",
+    "accessories": [
+      "SCDR",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "ASPD • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "LongLife": 5,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "EsnarSR": {
+    "heroId": "EsnarSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PrayerOfBlessing": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "EsnarT": {
+    "heroId": "EsnarT",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "EuropaSR": {
+    "heroId": "EuropaSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "LongLife": 5,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "EuropaT": {
+    "heroId": "EuropaT",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PrayerOfBlessing": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "GanymedeSR": {
+    "heroId": "GanymedeSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "GanymedeT": {
+    "heroId": "GanymedeT",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "GrandielSR": {
+    "heroId": "GrandielSR",
+    "accessories": [
+      "SCDR",
+      "SCDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "GrandielT": {
+    "heroId": "GrandielT",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PrayerOfBlessing": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "HarpeSR": {
+    "heroId": "HarpeSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "HarpeT": {
+    "heroId": "HarpeT",
+    "accessories": [
+      "BDR",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "ASPD • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "LongLife": 5,
+      "PrayerOfBlessing": 5,
+      "DivineProtection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "HwarinSR": {
+    "heroId": "HwarinSR",
+    "accessories": [
+      "BDR",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "LongLife": 5,
+      "PrayerOfBlessing": 5,
+      "DivineProtection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "HwarinT": {
+    "heroId": "HwarinT",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 4,
+      "Impulse": 5,
+      "Connection": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "IoSR": {
+    "heroId": "IoSR",
+    "accessories": [
+      "ASI",
+      "CRIT",
+      "ASI"
+    ],
+    "accessoryColor": "None",
+    "artifact": "BDI • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PrayerOfBlessing": 5,
+      "InvisibleHand": 5,
+      "Connection": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "IoT": {
+    "heroId": "IoT",
+    "accessories": [
+      "SCDR",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 3,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 5,
+      "LeftChaser": 0,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "IyoungSR": {
+    "heroId": "IyoungSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "JinSR": {
+    "heroId": "JinSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "JinT": {
+    "heroId": "JinT",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "KyleSR": {
+    "heroId": "KyleSR",
+    "accessories": [
+      "SCDR",
+      "SCDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "LapisSR": {
+    "heroId": "LapisSR",
+    "accessories": [
+      "CRIT",
+      "CRIT",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "LapisT": {
+    "heroId": "LapisT",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "LassSR": {
+    "heroId": "LassSR",
+    "accessories": [
+      "CRIT",
+      "CRIT",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "LassT": {
+    "heroId": "LassT",
+    "accessories": [
+      "CRIT",
+      "CRIT",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 4,
+      "Impulse": 5,
+      "Connection": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "LeySR": {
+    "heroId": "LeySR",
+    "accessories": [
+      "CRIT",
+      "CRIT",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PrayerOfBlessing": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "LeyT": {
+    "heroId": "LeyT",
+    "accessories": [
+      "SCDR",
+      "SCDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 4,
+      "Impulse": 5,
+      "Connection": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "LimeSR": {
+    "heroId": "LimeSR",
+    "accessories": [
+      "BDR",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "LongLife": 5,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "LimeT": {
+    "heroId": "LimeT",
+    "accessories": [
+      "BDR",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "LongLife": 5,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "LimeS": {
+    "heroId": "LimeS",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "LireSR": {
+    "heroId": "LireSR",
+    "accessories": [
+      "CRIT",
+      "CRIT",
+      "ASI"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "InvisibleHand": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "LireS": {
+    "heroId": "LireS",
+    "accessories": [
+      "CRIT",
+      "CRIT",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "LireT": {
+    "heroId": "LireT",
+    "accessories": [
+      "SCDR",
+      "SCDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "MariSR": {
+    "heroId": "MariSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "MariT": {
+    "heroId": "MariT",
+    "accessories": [
+      "ASI",
+      "CRIT",
+      "ASI"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 3,
+      "InvisibleHand": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 5,
+      "LeftChaser": 0,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "MaydenSR": {
+    "heroId": "MaydenSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "MaydenT": {
+    "heroId": "MaydenT",
+    "accessories": [
+      "SCDR",
+      "SCDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "MetatronSR": {
+    "heroId": "MetatronSR",
+    "accessories": [
+      "CRIT",
+      "CRIT",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 4,
+      "Impulse": 5,
+      "Connection": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "MyrielleSR": {
+    "heroId": "MyrielleSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PrayerOfBlessing": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "MystSR": {
+    "heroId": "MystSR",
+    "accessories": [
+      "BDR",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "ASPD • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "LongLife": 5,
+      "PrayerOfBlessing": 5,
+      "DivineProtection": 1,
+      "PureLuck": 4,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "MystT": {
+    "heroId": "MystT",
+    "accessories": [
+      "CRIT",
+      "CRIT",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "NeliaSR": {
+    "heroId": "NeliaSR",
+    "accessories": [
+      "CRIT",
+      "CRIT",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "Connection": 5,
+      "PersistentExecutioner": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "NeliaT": {
+    "heroId": "NeliaT",
+    "accessories": [
+      "SCDR",
+      "SCDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "NepteonSR": {
+    "heroId": "NepteonSR",
+    "accessories": [
+      "SCDR",
+      "SCDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "RagnarSR": {
+    "heroId": "RagnarSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PrayerOfBlessing": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "RagnarT": {
+    "heroId": "RagnarT",
+    "accessories": [
+      "BDR",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "LongLife": 5,
+      "Helper": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "RinSR": {
+    "heroId": "RinSR",
+    "accessories": [
+      "BDR",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "LongLife": 5,
+      "PrayerOfBlessing": 5,
+      "DivineProtection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "RinT": {
+    "heroId": "RinT",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 4,
+      "Impulse": 5,
+      "Connection": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "RonanSR": {
+    "heroId": "RonanSR",
+    "accessories": [
+      "SCDR",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "LongLife": 5,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "RonanT": {
+    "heroId": "RonanT",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 4,
+      "Impulse": 5,
+      "Connection": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "RufusSR": {
+    "heroId": "RufusSR",
+    "accessories": [
+      "CRIT",
+      "CRIT",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PrayerOfBlessing": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "RufusT": {
+    "heroId": "RufusT",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "RyanSR": {
+    "heroId": "RyanSR",
+    "accessories": [
+      "BDR",
+      "CDR",
+      "SDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "LongLife": 5,
+      "PrayerOfBlessing": 5,
+      "BreathOfLife": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "RyanT": {
+    "heroId": "RyanT",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "SerdinSR": {
+    "heroId": "SerdinSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Connection": 4,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "ScardeT": {
+    "heroId": "ScardeT",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "SieghartSR": {
+    "heroId": "SieghartSR",
+    "accessories": [
+      "BDR",
+      "SDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "SieghartT": {
+    "heroId": "SieghartT",
+    "accessories": [
+      "SCDR",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "LongLife": 3,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 5,
+      "LeftChaser": 0,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "SolSR": {
+    "heroId": "SolSR",
+    "accessories": [
+      "SCDR",
+      "SCDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 4,
+      "Impulse": 5,
+      "Connection": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "TiaSR": {
+    "heroId": "TiaSR",
+    "accessories": [
+      "BDR",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "LongLife": 5,
+      "PrayerOfBlessing": 5,
+      "DivineProtection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "TiaT": {
+    "heroId": "TiaT",
+    "accessories": [
+      "SCDR",
+      "SCDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "UnoS": {
+    "heroId": "UnoS",
+    "accessories": [
+      "CRIT",
+      "CRIT",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PrayerOfBlessing": 5,
+      "Impulse": 5,
+      "Connection": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "UraraSR": {
+    "heroId": "UraraSR",
+    "accessories": [
+      "SCDR",
+      "SCDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "VanessaSR": {
+    "heroId": "VanessaSR",
+    "accessories": [
+      "SCDR",
+      "SCDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "VeigasSR": {
+    "heroId": "VeigasSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "VeigasT": {
+    "heroId": "VeigasT",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "ViceSR": {
+    "heroId": "ViceSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • M. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 5,
+      "PureLuck": 5,
+      "Connection": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "ViceT": {
+    "heroId": "ViceT",
+    "accessories": [
+      "SCDR",
+      "SCDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 4,
+      "Impulse": 5,
+      "Connection": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "WernerSR": {
+    "heroId": "WernerSR",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 4,
+      "Impulse": 5,
+      "Connection": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "BasicAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "WernerT": {
+    "heroId": "WernerT",
+    "accessories": [
+      "CRIT",
+      "CDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • P. ATK • DMG INC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 4,
+      "Impulse": 5,
+      "Connection": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "CritChance": 5,
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageIncrease": 5,
+      "TrueDamageIncrease": 5,
+      "SkillAtkDamageReduction": 5
+    },
+    "siTraitList": null
+  },
+  "ZeroSR": {
+    "heroId": "ZeroSR",
+    "accessories": [
+      "CRIT",
+      "CRIT",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "LongLife": 5,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5,
+      "BasicAtkSpeedIncrease": 5
+    },
+    "siTraitList": null
+  },
+  "ZeroT": {
+    "heroId": "ZeroT",
+    "accessories": [
+      "SCDR",
+      "SCDR",
+      "CDR"
+    ],
+    "accessoryColor": "None",
+    "artifact": "CRIT • HP • DMG RDC",
+    "artifactType": "Normal",
+    "csTraits": {
+      "ElevatedPower": 1,
+      "PrayerOfBlessing": 5,
+      "PureLuck": 5,
+      "Impulse": 5,
+      "Connection": 4,
+      "LeftChaser": 3,
+      "RightChaser": 2
+    },
+    "lvlTraits": {
+      "SkillCooldownReduction": 5,
+      "BasicAtkSpeedIncrease": 5,
+      "SkillAtkDamageReduction": 5,
+      "BasicAtkDamageReduction": 5,
+      "HealingReceivedIncrease": 5
+    },
+    "siTraitList": null
+  }
+}
