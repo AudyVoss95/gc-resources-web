@@ -4,7 +4,7 @@ import path from 'node:path';
 // Configure os dados da sua planilha ou passe o caminho de um CSV via argumento
 const SPREADSHEET_ID = process.env.GC_SHEET_ID || '1FU4RI2MMvSQkO0k4c4IxgwY-hx2YFKNBIfhsXT4uC-I';
 const SHEET_RANGE = process.env.GC_SHEET_RANGE || 'unitdata!AA1:CD250';
-const API_KEY = process.env.GC_SHEETS_API_KEY || 'AIzaSyCppgAPAYzIS2PAQFNB6oPjXvWUXtQAuok"';
+const API_KEY = process.env.GC_SHEETS_API_KEY || 'AIzaSyCppgAPAYzIS2PAQFNB6oPjXvWUXtQAuok';
 const OUTPUT_PATH = path.resolve('public/data/builds.json');
 
 const HERO_NAME_ALIASES = {
