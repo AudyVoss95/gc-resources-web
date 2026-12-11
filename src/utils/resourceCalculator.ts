@@ -1,18 +1,20 @@
 import type {
+  AccountInventory,
   HeroClass,
   HeroDefinition,
   HeroProgress,
 } from '../types/gc';
 
 // Cópias do herói por estrela azul de Transcendência (T1 -> T6)
+// T1 a T3 = 1 cópia cada | T4 a T6 = 2 cópias cada (Total T0->T6 = 9 cópias)
 const TRANSCENDENCE_COPY_COSTS: number[] = [
   0, // T0
-  1, // T1
-  1, // T2
-  1, // T3
-  1, // T4
-  1, // T5
-  1, // T6
+  1, // T1 (1 cópia)
+  1, // T2 (1 cópia)
+  1, // T3 (1 cópia)
+  2, // T4 (2 cópias)
+  2, // T5 (2 cópias)
+  2, // T6 (2 cópias)
 ];
 
 // Chaser (CL 1 -> 25): Growth Cubes e Growth Essences (da classe do herói)
@@ -88,10 +90,24 @@ export interface HeroResourceNeed {
   gold: number;
 }
 
+export interface HeroCopyDeficit {
+  heroId: string;
+  displayName: string;
+  heroClass: HeroClass;
+  required: number;
+  owned: number;
+  missing: number;
+}
+
 export interface TotalResourceSummary {
-  total: HeroResourceNeed;
-  essencesByClass: Record<HeroClass, number>;
-  copiesByHero: { heroId: string; displayName: string; copies: number }[];
+  required: HeroResourceNeed;
+  owned: HeroResourceNeed;
+  missing: HeroResourceNeed;
+  essencesByClass: Record<
+    HeroClass,
+    { required: number; owned: number; missing: number }
+  >;
+  copiesByHero: HeroCopyDeficit[];
   plannedHeroesCount: number;
 }
 
@@ -171,16 +187,39 @@ export function calculateHeroNeed(
 
 export function calculateTotalResources(
   catalog: HeroDefinition[],
-  heroesMap: Record<string, HeroProgress>
+  heroesMap: Record<string, HeroProgress>,
+  inventory?: AccountInventory
 ): TotalResourceSummary {
-  const summary: TotalResourceSummary = {
-    total: emptyNeed(),
+  const inv: AccountInventory = inventory ?? {
+    growthCubes: 0,
+    divineCrystals: 0,
+    gold: 0,
     essencesByClass: {
       Assault: 0,
       Mage: 0,
       Ranger: 0,
       Tank: 0,
       Healer: 0,
+    },
+    copiesByHero: {},
+  };
+
+  const summary: TotalResourceSummary = {
+    required: emptyNeed(),
+    owned: {
+      copies: 0,
+      growthCubes: inv.growthCubes ?? 0,
+      growthEssences: 0,
+      divineCrystals: inv.divineCrystals ?? 0,
+      gold: inv.gold ?? 0,
+    },
+    missing: emptyNeed(),
+    essencesByClass: {
+      Assault: { required: 0, owned: inv.essencesByClass.Assault ?? 0, missing: 0 },
+      Mage: { required: 0, owned: inv.essencesByClass.Mage ?? 0, missing: 0 },
+      Ranger: { required: 0, owned: inv.essencesByClass.Ranger ?? 0, missing: 0 },
+      Tank: { required: 0, owned: inv.essencesByClass.Tank ?? 0, missing: 0 },
+      Healer: { required: 0, owned: inv.essencesByClass.Healer ?? 0, missing: 0 },
     },
     copiesByHero: [],
     plannedHeroesCount: 0,
@@ -199,22 +238,47 @@ export function calculateTotalResources(
 
     summary.plannedHeroesCount += 1;
 
-    summary.total.copies += need.copies;
-    summary.total.growthCubes += need.growthCubes;
-    summary.total.growthEssences += need.growthEssences;
-    summary.total.divineCrystals += need.divineCrystals;
-    summary.total.gold += need.gold;
+    summary.required.copies += need.copies;
+    summary.required.growthCubes += need.growthCubes;
+    summary.required.growthEssences += need.growthEssences;
+    summary.required.divineCrystals += need.divineCrystals;
+    summary.required.gold += need.gold;
 
-    summary.essencesByClass[hero.heroClass] += need.growthEssences;
+    summary.essencesByClass[hero.heroClass].required += need.growthEssences;
 
     if (need.copies > 0) {
+      const ownedCopies = inv.copiesByHero[hero.id] ?? 0;
+      const missingCopies = Math.max(0, need.copies - ownedCopies);
+      summary.owned.copies += Math.min(need.copies, ownedCopies);
+      summary.missing.copies += missingCopies;
+
       summary.copiesByHero.push({
         heroId: hero.id,
         displayName: hero.displayName,
-        copies: need.copies,
+        heroClass: hero.heroClass,
+        required: need.copies,
+        owned: ownedCopies,
+        missing: missingCopies,
       });
     }
   }
+
+  for (const cls of HERO_CLASSES_ORDER) {
+    const bucket = summary.essencesByClass[cls];
+    bucket.missing = Math.max(0, bucket.required - bucket.owned);
+    summary.owned.growthEssences += bucket.owned;
+    summary.missing.growthEssences += bucket.missing;
+  }
+
+  summary.missing.growthCubes = Math.max(
+    0,
+    summary.required.growthCubes - summary.owned.growthCubes
+  );
+  summary.missing.divineCrystals = Math.max(
+    0,
+    summary.required.divineCrystals - summary.owned.divineCrystals
+  );
+  summary.missing.gold = Math.max(0, summary.required.gold - summary.owned.gold);
 
   return summary;
 }

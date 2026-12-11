@@ -37,7 +37,7 @@ jobs:
         env:
           GC_SHEET_ID: ${{ secrets.GC_SHEET_ID }}
           GC_SHEETS_API_KEY: ${{ secrets.GC_SHEETS_API_KEY }}
-          GC_SHEET_RANGE: ${{ vars.GC_SHEET_RANGE || 'unitdata!AA1:CD250' }}
+          GC_SHEET_RANGE: 'unitdata!AA1:CD250'
         run: |
           if [ -n "$GC_SHEET_ID" ] && [ -n "$GC_SHEETS_API_KEY" ]; then
             node scripts/update-builds.mjs

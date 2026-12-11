@@ -1,10 +1,31 @@
-import { useState, useEffect } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import { HEROES_CATALOG } from '../data/heroes';
-import type { HeroProgress, UserProfile } from '../types/gc';
+import type {
+  AccountInventory,
+  HeroClass,
+  HeroProgress,
+  UserProfile,
+} from '../types/gc';
 
-const STORAGE_KEY = 'gc_resources_profiles_v1';
+const STORAGE_KEY = 'gc_resources_profiles_v2';
 
-function createEmptyHeroesMap(): Record<string, HeroProgress> {
+export function createEmptyInventory(): AccountInventory {
+  return {
+    growthCubes: 0,
+    divineCrystals: 0,
+    gold: 0,
+    essencesByClass: {
+      Assault: 0,
+      Mage: 0,
+      Ranger: 0,
+      Tank: 0,
+      Healer: 0,
+    },
+    copiesByHero: {},
+  };
+}
+
+function buildDefaultHeroesMap(): Record<string, HeroProgress> {
   const map: Record<string, HeroProgress> = {};
   for (const hero of HEROES_CATALOG) {
     map[hero.id] = {
@@ -14,6 +35,7 @@ function createEmptyHeroesMap(): Record<string, HeroProgress> {
       transcendence: 0,
       chaserLevel: 0,
       soulImprint: 0,
+      descent: 0,
       petLevel: 0,
       accessorySet: 'None',
       artifactType: 'Normal',
@@ -22,101 +44,206 @@ function createEmptyHeroesMap(): Record<string, HeroProgress> {
   return map;
 }
 
-function createDefaultProfile(): UserProfile {
+function createNewProfile(name: string, isDefault = false): UserProfile {
   return {
-    id: crypto.randomUUID(),
-    name: 'Default',
-    isDefault: true,
+    id: crypto.randomUUID ? crypto.randomUUID() : `prof_${Date.now()}`,
+    name,
+    isDefault,
     updatedAt: new Date().toISOString(),
-    heroes: createEmptyHeroesMap(),
+    heroes: buildDefaultHeroesMap(),
+    inventory: createEmptyInventory(),
   };
 }
 
 export function useProfiles() {
   const [profiles, setProfiles] = useState<UserProfile[]>(() => {
-    const saved = localStorage.getItem(STORAGE_KEY);
-    if (saved) {
-      try {
-        const parsed = JSON.parse(saved);
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw) as UserProfile[];
         if (Array.isArray(parsed) && parsed.length > 0) return parsed;
-      } catch {
-        // fallback para perfil padrão
       }
+    } catch (err) {
+      console.error('Erro ao ler perfis salvos:', err);
     }
-    return [createDefaultProfile()];
+    return [createNewProfile('Conta Principal', true)];
   });
 
-  const [selectedId, setSelectedId] = useState<string>(() => {
+  const [activeId, setActiveId] = useState<string>(() => {
     const def = profiles.find((p) => p.isDefault) ?? profiles[0];
     return def.id;
   });
 
   useEffect(() => {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(profiles));
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(profiles));
+    } catch (err) {
+      console.error('Erro ao salvar perfis:', err);
+    }
   }, [profiles]);
 
   const currentProfile =
-    profiles.find((p) => p.id === selectedId) ?? profiles[0];
+    profiles.find((p) => p.id === activeId) ?? profiles[0];
 
-  const updateHeroProgress = (
-    heroId: string,
-    patch: Partial<HeroProgress>
-  ) => {
-    setProfiles((prev) =>
-      prev.map((profile) => {
-        if (profile.id !== currentProfile.id) return profile;
-        const existing = profile.heroes[heroId] ?? {
-          heroId,
-          owned: false,
-          level: 1,
-          transcendence: 0,
-          chaserLevel: 0,
-          soulImprint: 0,
-          petLevel: 0,
-          accessorySet: 'None',
-          artifactType: 'Normal',
-        };
-        return {
-          ...profile,
-          updatedAt: new Date().toISOString(),
-          heroes: {
-            ...profile.heroes,
-            [heroId]: { ...existing, ...patch },
-          },
-        };
-      })
-    );
-  };
+  const updateHeroProgress = useCallback(
+    (heroId: string, patch: Partial<HeroProgress>) => {
+      setProfiles((prev) =>
+        prev.map((prof) => {
+          if (prof.id !== currentProfile.id) return prof;
+          const existing = prof.heroes[heroId] ?? {
+            heroId,
+            owned: false,
+            level: 1,
+            transcendence: 0,
+            chaserLevel: 0,
+            soulImprint: 0,
+            descent: 0,
+            petLevel: 0,
+            accessorySet: 'None',
+            artifactType: 'Normal',
+          };
+          return {
+            ...prof,
+            updatedAt: new Date().toISOString(),
+            heroes: {
+              ...prof.heroes,
+              [heroId]: { ...existing, ...patch },
+            },
+          };
+        })
+      );
+    },
+    [currentProfile.id]
+  );
 
-  const exportProfileJson = () => {
+  const updateInventory = useCallback(
+    (patch: Partial<AccountInventory>) => {
+      setProfiles((prev) =>
+        prev.map((prof) => {
+          if (prof.id !== currentProfile.id) return prof;
+          const curInv = prof.inventory ?? createEmptyInventory();
+          return {
+            ...prof,
+            updatedAt: new Date().toISOString(),
+            inventory: { ...curInv, ...patch },
+          };
+        })
+      );
+    },
+    [currentProfile.id]
+  );
+
+  const updateClassEssenceStock = useCallback(
+    (heroClass: HeroClass, amount: number) => {
+      setProfiles((prev) =>
+        prev.map((prof) => {
+          if (prof.id !== currentProfile.id) return prof;
+          const curInv = prof.inventory ?? createEmptyInventory();
+          return {
+            ...prof,
+            updatedAt: new Date().toISOString(),
+            inventory: {
+              ...curInv,
+              essencesByClass: {
+                ...curInv.essencesByClass,
+                [heroClass]: Math.max(0, amount),
+              },
+            },
+          };
+        })
+      );
+    },
+    [currentProfile.id]
+  );
+
+  const updateHeroCopyStock = useCallback(
+    (heroId: string, amount: number) => {
+      setProfiles((prev) =>
+        prev.map((prof) => {
+          if (prof.id !== currentProfile.id) return prof;
+          const curInv = prof.inventory ?? createEmptyInventory();
+          return {
+            ...prof,
+            updatedAt: new Date().toISOString(),
+            inventory: {
+              ...curInv,
+              copiesByHero: {
+                ...curInv.copiesByHero,
+                [heroId]: Math.max(0, amount),
+              },
+            },
+          };
+        })
+      );
+    },
+    [currentProfile.id]
+  );
+
+  const addProfile = useCallback((name: string) => {
+    const trimmed = name.trim();
+    if (!trimmed) return;
+    const created = createNewProfile(trimmed, false);
+    setProfiles((prev) => [...prev, created]);
+    setActiveId(created.id);
+  }, []);
+
+  const deleteProfile = useCallback(
+    (id: string) => {
+      setProfiles((prev) => {
+        if (prev.length <= 1) return prev;
+        const filtered = prev.filter((p) => p.id !== id);
+        if (activeId === id) {
+          setActiveId(filtered[0].id);
+        }
+        return filtered;
+      });
+    },
+    [activeId]
+  );
+
+  const exportProfileJson = useCallback(() => {
     const blob = new Blob([JSON.stringify(currentProfile, null, 2)], {
       type: 'application/json',
     });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `${currentProfile.name}.json`;
+    a.download = `${currentProfile.name.replace(/\s+/g, '_')}_gc_profile.json`;
     a.click();
     URL.revokeObjectURL(url);
-  };
+  }, [currentProfile]);
 
-  const importProfileJson = async (file: File) => {
-    const text = await file.text();
-    const imported = JSON.parse(text) as UserProfile;
-    const newProfile: UserProfile = {
-      ...imported,
-      id: crypto.randomUUID(),
-      heroes: { ...createEmptyHeroesMap(), ...imported.heroes },
+  const importProfileJson = useCallback((file: File) => {
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const imported = JSON.parse(String(reader.result)) as UserProfile;
+        if (!imported.heroes) throw new Error('Arquivo de perfil inválido.');
+        const normalized: UserProfile = {
+          ...imported,
+          id: crypto.randomUUID ? crypto.randomUUID() : `imp_${Date.now()}`,
+          inventory: imported.inventory ?? createEmptyInventory(),
+        };
+        setProfiles((prev) => [...prev, normalized]);
+        setActiveId(normalized.id);
+      } catch (err) {
+        alert('Erro ao importar JSON: arquivo inválido.');
+        console.error(err);
+      }
     };
-    setProfiles((prev) => [...prev, newProfile]);
-    setSelectedId(newProfile.id);
-  };
+    reader.readAsText(file);
+  }, []);
 
   return {
     profiles,
     currentProfile,
-    setSelectedId,
+    setActiveId,
+    addProfile,
+    deleteProfile,
     updateHeroProgress,
+    updateInventory,
+    updateClassEssenceStock,
+    updateHeroCopyStock,
     exportProfileJson,
     importProfileJson,
   };

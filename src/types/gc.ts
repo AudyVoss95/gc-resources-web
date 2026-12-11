@@ -80,10 +80,19 @@ export interface HeroBuild {
   siTraitList: number[][] | null;
 }
 
+export interface AccountInventory {
+  growthCubes: number;
+  divineCrystals: number;
+  gold: number;
+  essencesByClass: Record<HeroClass, number>;
+  copiesByHero: Record<string, number>;
+}
+
 export interface UserProfile {
   id: string;
   name: string;
   isDefault?: boolean;
   updatedAt?: string;
   heroes: Record<string, HeroProgress>;
+  inventory?: AccountInventory;
 }

@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Download, Upload } from 'lucide-react';
+import { Download, Plus, Trash2, Upload } from 'lucide-react';
 import { HEROES_CATALOG } from './data/heroes';
 import { useProfiles } from './hooks/useProfiles';
 import { loadStaticBuilds } from './services/buildsService';
@@ -18,8 +18,15 @@ import type {
 
 export default function App() {
   const {
+    profiles,
     currentProfile,
+    setActiveId,
+    addProfile,
+    deleteProfile,
     updateHeroProgress,
+    updateInventory,
+    updateClassEssenceStock,
+    updateHeroCopyStock,
     exportProfileJson,
     importProfileJson,
   } = useProfiles();
@@ -67,9 +74,19 @@ export default function App() {
   );
 
   const resourceSummary = useMemo(
-    () => calculateTotalResources(HEROES_CATALOG, currentProfile.heroes),
+    () =>
+      calculateTotalResources(
+        HEROES_CATALOG,
+        currentProfile.heroes,
+        currentProfile.inventory
+      ),
     [currentProfile]
   );
+
+  const handleNewProfile = () => {
+    const name = window.prompt('Nome do novo perfil (ex: Global, KR, Alt):');
+    if (name) addProfile(name);
+  };
 
   return (
     <div style={styles.page}>
@@ -77,17 +94,59 @@ export default function App() {
         <div>
           <h1 style={styles.title}>GC Resources Web</h1>
           <p style={styles.subtitle}>
-            Perfil: <strong>{currentProfile.name}</strong> • Heróis obtidos:{' '}
+            Heróis obtidos:{' '}
             <strong>
               {ownedCount}/{HEROES_CATALOG.length}
-            </strong>
+            </strong>{' '}
+            • Meta ativa: <strong>{resourceSummary.plannedHeroesCount}</strong>
           </p>
         </div>
 
         <div style={styles.actions}>
+          <div style={styles.profileBar}>
+            <select
+              value={currentProfile.id}
+              onChange={(e) => setActiveId(e.target.value)}
+              style={styles.profileSelect}
+              title="Selecionar Perfil"
+            >
+              {profiles.map((p) => (
+                <option key={p.id} value={p.id}>
+                  {p.name}
+                </option>
+              ))}
+            </select>
+
+            <button
+              type="button"
+              style={styles.iconBtn}
+              onClick={handleNewProfile}
+              title="Criar novo perfil"
+            >
+              <Plus size={16} />
+            </button>
+
+            {profiles.length > 1 && (
+              <button
+                type="button"
+                style={styles.iconBtn}
+                onClick={() => {
+                  if (
+                    window.confirm(`Excluir o perfil "${currentProfile.name}"?`)
+                  ) {
+                    deleteProfile(currentProfile.id);
+                  }
+                }}
+                title="Excluir perfil atual"
+              >
+                <Trash2 size={16} color="#f87171" />
+              </button>
+            )}
+          </div>
+
           <label style={styles.btnSecondary}>
             <Upload size={16} />
-            <span>Importar Perfil</span>
+            <span>Importar</span>
             <input
               type="file"
               accept=".json"
@@ -106,7 +165,13 @@ export default function App() {
         </div>
       </header>
 
-      <ResourceSummaryPanel summary={resourceSummary} />
+      <ResourceSummaryPanel
+        summary={resourceSummary}
+        inventory={currentProfile.inventory}
+        onUpdateInventory={updateInventory}
+        onUpdateClassEssence={updateClassEssenceStock}
+        onUpdateHeroCopy={updateHeroCopyStock}
+      />
 
       <FilterBar
         search={search}
@@ -166,7 +231,34 @@ const styles: Record<string, React.CSSProperties> = {
   },
   title: { margin: 0, fontSize: 24 },
   subtitle: { margin: '4px 0 0', color: '#94a3b8', fontSize: 14 },
-  actions: { display: 'flex', gap: 10, flexWrap: 'wrap' },
+  actions: { display: 'flex', gap: 10, flexWrap: 'wrap', alignItems: 'center' },
+  profileBar: {
+    display: 'flex',
+    alignItems: 'center',
+    gap: 6,
+    backgroundColor: '#1e293b',
+    padding: '4px 8px',
+    borderRadius: 8,
+    border: '1px solid #334155',
+  },
+  profileSelect: {
+    backgroundColor: 'transparent',
+    color: '#f8fafc',
+    border: 'none',
+    outline: 'none',
+    fontSize: 13,
+    fontWeight: 600,
+    cursor: 'pointer',
+  },
+  iconBtn: {
+    background: 'transparent',
+    border: 'none',
+    color: '#94a3b8',
+    cursor: 'pointer',
+    display: 'flex',
+    alignItems: 'center',
+    padding: 4,
+  },
   btnPrimary: {
     display: 'flex',
     alignItems: 'center',
