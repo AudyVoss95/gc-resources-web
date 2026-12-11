@@ -6,6 +6,8 @@ import { loadStaticBuilds } from './services/buildsService';
 import { FilterBar } from './components/FilterBar';
 import { HeroCard } from './components/HeroCard';
 import { HeroModal } from './components/HeroModal';
+import { ResourceSummaryPanel } from './components/ResourceSummaryPanel';
+import { calculateTotalResources } from './utils/resourceCalculator';
 import type {
   HeroAttribute,
   HeroBuild,
@@ -64,6 +66,11 @@ export default function App() {
     [currentProfile]
   );
 
+  const resourceSummary = useMemo(
+    () => calculateTotalResources(HEROES_CATALOG, currentProfile.heroes),
+    [currentProfile]
+  );
+
   return (
     <div style={styles.page}>
       <header style={styles.header}>
@@ -98,6 +105,8 @@ export default function App() {
           </button>
         </div>
       </header>
+
+      <ResourceSummaryPanel summary={resourceSummary} />
 
       <FilterBar
         search={search}

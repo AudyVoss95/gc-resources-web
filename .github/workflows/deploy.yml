@@ -3,6 +3,9 @@ name: Deploy GC Resources Web to GitHub Pages
 on:
   push:
     branches: [main]
+  schedule:
+    # Roda automaticamente toda quarta-feira às 09:00 UTC (06:00 BRT)
+    - cron: '0 9 * * 3'
   workflow_dispatch:
 
 permissions:
@@ -29,6 +32,18 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: Sync builds from Google Sheets
+        env:
+          GC_SHEET_ID: ${{ secrets.GC_SHEET_ID }}
+          GC_SHEETS_API_KEY: ${{ secrets.GC_SHEETS_API_KEY }}
+          GC_SHEET_RANGE: ${{ vars.GC_SHEET_RANGE || 'unitdata!AA1:CD250' }}
+        run: |
+          if [ -n "$GC_SHEET_ID" ] && [ -n "$GC_SHEETS_API_KEY" ]; then
+            node scripts/update-builds.mjs
+          else
+            echo "Secrets GC_SHEET_ID/GC_SHEETS_API_KEY ausentes; mantendo builds.json do repositório."
+          fi
 
       - name: Build project
         run: npm run build

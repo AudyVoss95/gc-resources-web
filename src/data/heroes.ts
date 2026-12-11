@@ -8,7 +8,21 @@ export const HERO_ATTRIBUTES_ORDER: HeroAttribute[] = [
   'Destruction',
 ];
 
-export const HEROES_CATALOG: HeroDefinition[] = [
+// Liste aqui os IDs dos personagens que já possuem Descendência liberada no jogo.
+// Para habilitar novos personagens futuramente, basta adicionar o ID neste Set.
+const HEROES_WITH_DESCENT = new Set<string>([
+  'ElesisSR', 'LireSR', 'ArmeSR', 'LassSR', 'RyanSR', 'RonanSR',
+  'AmySR', 'JinSR', 'SieghartSR', 'MariSR', 'DioSR', 'ZeroSR',
+  'LeySR', 'RufusSR', 'RinSR', 'AsinSR', 'LimeSR', 'EdelSR',
+  'VeigasSR', 'GrandielSR', 'SerdinSR', 'KanavanSR', 'WernerSR',
+  'NeliaSR', 'IoSR', 'HwarinSR', 'EuropaSR', 'TiaSR', 'LapisSR',
+  'HarpeSR', 'CallistoSR', 'CindySR', 'RagnarSR', 'MystSR',
+  'BastetSR', 'DecaneeSR', 'AiSR', 'SolSR', 'MaydenSR', 'GanymedeSR',
+  'BrammashellSR', 'NepteonSR', 'DeiaSR', 'UraraSR', 'MyrielleSR',
+  'IyoungSR', 'AylaSR', 'MetatronSR', 'ViceSR',
+]);
+
+const RAW_HEROES_CATALOG: HeroDefinition[] = [
   { id: 'AiSR', baseName: 'Ai', displayName: 'Ai', rarity: 'SR', heroClass: 'Mage', attribute: 'Cycle', hasPet: true },
   { id: 'AiT', baseName: 'Ai', displayName: 'Ai (T)', rarity: 'T', heroClass: 'Tank', attribute: 'Life', hasPet: true },
   { id: 'AmySR', baseName: 'Amy', displayName: 'Amy', rarity: 'SR', heroClass: 'Healer', attribute: 'Balance', hasPet: true },
@@ -104,6 +118,11 @@ export const HEROES_CATALOG: HeroDefinition[] = [
   { id: 'ZeroSR', baseName: 'Zero', displayName: 'Zero', rarity: 'SR', heroClass: 'Tank', attribute: 'Destruction', hasPet: true },
   { id: 'ZeroT', baseName: 'Zero', displayName: 'Zero (T)', rarity: 'T', heroClass: 'Healer', attribute: 'Balance', hasPet: true },
 ];
+
+export const HEROES_CATALOG: HeroDefinition[] = RAW_HEROES_CATALOG.map((hero) => ({
+  ...hero,
+  hasDescent: HEROES_WITH_DESCENT.has(hero.id),
+}));
 
 export const getHeroIconUrl = (heroId: string) =>
   `${import.meta.env.BASE_URL}assets/heroes/${heroId}.png`;

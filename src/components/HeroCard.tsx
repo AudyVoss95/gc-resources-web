@@ -59,6 +59,7 @@ export const HeroCard: React.FC<HeroCardProps> = ({
           <span>Lv.{progress?.level ?? 1}</span>
           <span>CL {progress?.chaserLevel ?? 0}</span>
           <span>SI {progress?.soulImprint ?? 0}</span>
+          {hero.hasDescent && <span>D {progress?.descent ?? 0}</span>}
         </div>
       </div>
     </div>

@@ -1,6 +1,7 @@
 import React from 'react';
 import { CheckCircle2, Sparkles, X } from 'lucide-react';
 import { getHeroIconUrl } from '../data/heroes';
+import { calculateHeroNeed } from '../utils/resourceCalculator';
 import type {
   AccessorySet,
   ArtifactType,
@@ -50,6 +51,13 @@ export const HeroModal: React.FC<HeroModalProps> = ({
   onUpdate,
   onClose,
 }) => {
+  const heroNeed = calculateHeroNeed(hero, progress);
+  const hasAnyNeed =
+    heroNeed.copies > 0 ||
+    heroNeed.growthCubes > 0 ||
+    heroNeed.growthEssences > 0 ||
+    heroNeed.divineCrystals > 0;
+
   return (
     <div style={styles.overlay} onClick={onClose}>
       <div style={styles.modal} onClick={(e) => e.stopPropagation()}>
@@ -83,6 +91,7 @@ export const HeroModal: React.FC<HeroModalProps> = ({
             <span>Herói obtido na conta</span>
           </label>
 
+          {/* Progresso Atual */}
           <div style={styles.formGrid}>
             <label style={styles.field}>
               <span>Nível</span>
@@ -140,6 +149,22 @@ export const HeroModal: React.FC<HeroModalProps> = ({
               />
             </label>
 
+            {hero.hasDescent && (
+              <label style={styles.field}>
+                <span>Descendência (0–10)</span>
+                <input
+                  type="number"
+                  min={0}
+                  max={10}
+                  value={progress?.descent ?? 0}
+                  onChange={(e) =>
+                    onUpdate(hero.id, { descent: Number(e.target.value) })
+                  }
+                  style={styles.input}
+                />
+              </label>
+            )}
+
             <label style={styles.field}>
               <span>Nível do Pet</span>
               <input
@@ -191,6 +216,148 @@ export const HeroModal: React.FC<HeroModalProps> = ({
             </label>
           </div>
 
+          {/* Metas da Calculadora de Recursos */}
+          <div style={styles.targetBox}>
+            <div style={styles.targetHeader}>
+              <strong style={{ fontSize: 13 }}>Metas de Evolução</strong>
+              <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+                <button
+                  type="button"
+                  style={styles.presetBtn}
+                  onClick={() =>
+                    onUpdate(hero.id, {
+                      targetTranscendence: 6,
+                      targetChaserLevel: 20,
+                      targetSoulImprint: 10,
+                    })
+                  }
+                >
+                  Meta T6 / CL20 / SI10
+                </button>
+                <button
+                  type="button"
+                  style={styles.presetBtn}
+                  onClick={() =>
+                    onUpdate(hero.id, {
+                      targetTranscendence: 6,
+                      targetChaserLevel: 25,
+                      targetSoulImprint: 15,
+                      ...(hero.hasDescent ? { targetDescent: 10 } : {}),
+                    })
+                  }
+                >
+                  Full {hero.hasDescent ? '(CL25 / SI15 / D10)' : '(CL25 / SI15)'}
+                </button>
+              </div>
+            </div>
+
+            <div
+              style={{
+                ...styles.targetGrid,
+                gridTemplateColumns: hero.hasDescent
+                  ? '1fr 1fr 1fr 1fr'
+                  : '1fr 1fr 1fr',
+              }}
+            >
+              <label style={styles.field}>
+                <span>Meta Transc.</span>
+                <input
+                  type="number"
+                  min={progress?.transcendence ?? 0}
+                  max={6}
+                  value={
+                    progress?.targetTranscendence ?? progress?.transcendence ?? 0
+                  }
+                  onChange={(e) =>
+                    onUpdate(hero.id, {
+                      targetTranscendence: Number(e.target.value),
+                    })
+                  }
+                  style={styles.input}
+                />
+              </label>
+
+              <label style={styles.field}>
+                <span>Meta Chaser</span>
+                <input
+                  type="number"
+                  min={progress?.chaserLevel ?? 0}
+                  max={25}
+                  value={
+                    progress?.targetChaserLevel ?? progress?.chaserLevel ?? 0
+                  }
+                  onChange={(e) =>
+                    onUpdate(hero.id, {
+                      targetChaserLevel: Number(e.target.value),
+                    })
+                  }
+                  style={styles.input}
+                />
+              </label>
+
+              <label style={styles.field}>
+                <span>Meta SI</span>
+                <input
+                  type="number"
+                  min={progress?.soulImprint ?? 0}
+                  max={15}
+                  value={
+                    progress?.targetSoulImprint ?? progress?.soulImprint ?? 0
+                  }
+                  onChange={(e) =>
+                    onUpdate(hero.id, {
+                      targetSoulImprint: Number(e.target.value),
+                    })
+                  }
+                  style={styles.input}
+                />
+              </label>
+
+              {hero.hasDescent && (
+                <label style={styles.field}>
+                  <span>Meta Descend.</span>
+                  <input
+                    type="number"
+                    min={progress?.descent ?? 0}
+                    max={10}
+                    value={progress?.targetDescent ?? progress?.descent ?? 0}
+                    onChange={(e) =>
+                      onUpdate(hero.id, {
+                        targetDescent: Number(e.target.value),
+                      })
+                    }
+                    style={styles.input}
+                  />
+                </label>
+              )}
+            </div>
+
+            {hasAnyNeed && (
+              <div style={styles.needSummary}>
+                <span>Faltam: </span>
+                <strong>{heroNeed.copies}x Cópias</strong> •{' '}
+                <strong>
+                  {heroNeed.growthCubes.toLocaleString()} Growth Cubes
+                </strong>{' '}
+                •{' '}
+                <strong>
+                  {heroNeed.growthEssences.toLocaleString()} {hero.heroClass}{' '}
+                  Essences
+                </strong>
+                {heroNeed.divineCrystals > 0 && (
+                  <>
+                    {' '}
+                    •{' '}
+                    <strong>
+                      {heroNeed.divineCrystals.toLocaleString()} Divine Crystals
+                    </strong>
+                  </>
+                )}
+              </div>
+            )}
+          </div>
+
+          {/* Build Recomendada */}
           <div style={styles.buildBox}>
             <h4
               style={{
@@ -253,7 +420,7 @@ const styles: Record<string, React.CSSProperties> = {
     border: '1px solid #334155',
     borderRadius: 14,
     width: '100%',
-    maxWidth: 540,
+    maxWidth: 580,
     maxHeight: '90vh',
     overflowY: 'auto',
     padding: 20,
@@ -299,6 +466,41 @@ const styles: Record<string, React.CSSProperties> = {
     border: '1px solid #334155',
     borderRadius: 6,
     padding: '6px 10px',
+  },
+  targetBox: {
+    backgroundColor: '#0f172a',
+    padding: 12,
+    borderRadius: 8,
+    border: '1px solid #334155',
+    display: 'flex',
+    flexDirection: 'column',
+    gap: 10,
+  },
+  targetHeader: {
+    display: 'flex',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    flexWrap: 'wrap',
+    gap: 8,
+  },
+  presetBtn: {
+    backgroundColor: '#1e293b',
+    color: '#38bdf8',
+    border: '1px solid #334155',
+    borderRadius: 6,
+    padding: '4px 8px',
+    fontSize: 11,
+    cursor: 'pointer',
+  },
+  targetGrid: {
+    display: 'grid',
+    gap: 10,
+  },
+  needSummary: {
+    fontSize: 12,
+    color: '#fbbf24',
+    paddingTop: 6,
+    borderTop: '1px solid #1e293b',
   },
   buildBox: {
     backgroundColor: '#0f172a',
